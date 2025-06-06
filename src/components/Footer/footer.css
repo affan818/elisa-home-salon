@@ -1,0 +1,47 @@
+/* Fresh and Energetic Background Colors */
+.bg-ocean-blue {
+  background-color: #00b8d9; /* Ocean Blue */
+}
+
+.bg-soft-yellow {
+  background-color: #ffeb3b; /* Soft Yellow */
+}
+
+.bg-soft-green {
+  background-color: #a8e6cf; /* Soft Green */
+}
+
+.bg-dark-blue {
+  background-color: #2a4d6e; /* Dark Blue */
+}
+
+/* Text Colors */
+.text-ocean-blue {
+  color: #00b8d9; /* Ocean Blue */
+}
+
+.text-soft-yellow {
+  color: #ffeb3b; /* Soft Yellow */
+}
+
+.text-soft-green {
+  color: #a8e6cf; /* Soft Green */
+}
+
+.text-dark-blue {
+  color: #2a4d6e; /* Dark Blue */
+}
+
+/* Hover Effects */
+.hover:text-soft-yellow:hover {
+  color: #ffeb3b; /* Hover to Soft Yellow */
+}
+
+.hover:text-soft-green:hover {
+  color: #a8e6cf; /* Hover to Soft Green */
+}
+
+/* Divider Line Color */
+hr {
+  border-color: #00b8d9; /* Ocean Blue Divider */
+}
