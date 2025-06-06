@@ -1,10 +1,18 @@
 import React from "react";
+<<<<<<< HEAD
 import AnimatedHeader from "../AnimatedHeader.jsx/AnimatedHeader";
 import contactImg from "../../assets/contact.png";
 
 const Contact = () => {
   return (
     <div className="bg-[#E0F7FA] text-[#333333]">
+=======
+import AnimatedHeader from "../AnimatedHeader/AnimatedHeader.jsx";
+import ContactForm from "../contactform/Contactfrom";
+const Contact = () => {
+  return (
+    <div className="bg-[#FAF3E0] text-[#2E2C29]">
+>>>>>>> 2d9c0af6467a7369a773f37de98c028a1c5c137d
       {/* Header Section */}
       <AnimatedHeader title="Contact" />
 
@@ -13,7 +21,11 @@ const Contact = () => {
         <div className="max-w-screen-xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Left Side - Contact Form */}
           <div className="relative z-10 bg-transparent p-6 rounded-xl shadow-lg border-2 border-[#ddd] overflow-hidden">
+<<<<<<< HEAD
             <h2 className="text-3xl font-extrabold text-[#00B0FF] mb-4">
+=======
+            <h2 className="text-3xl font-extrabold text-[#1A237E] mb-4">
+>>>>>>> 2d9c0af6467a7369a773f37de98c028a1c5c137d
               Contact Us
             </h2>
             <p className="text-[#757575] text-lg mb-6 leading-relaxed">
@@ -21,6 +33,7 @@ const Contact = () => {
               will get back to you as soon as possible.
             </p>
 
+<<<<<<< HEAD
             <form action="#" method="POST">
               {/* Name Field */}
               <div className="mb-5">
@@ -86,12 +99,19 @@ const Contact = () => {
                 </button>
               </div>
             </form>
+=======
+            <ContactForm />
+>>>>>>> 2d9c0af6467a7369a773f37de98c028a1c5c137d
           </div>
 
           {/* Right Side - Image */}
           <div className="relative overflow-hidden rounded-xl shadow-lg">
             <img
+<<<<<<< HEAD
               src="https://images.pexels.com/photos/1200636/pexels-photo-1200636.jpeg?auto=compress&cs=tinysrgb&w=600"
+=======
+              src="https://images.pexels.com/photos/29354290/pexels-photo-29354290/free-photo-of-elegant-portrait-of-a-glamorous-woman.jpeg?auto=compress&cs=tinysrgb&w=600"
+>>>>>>> 2d9c0af6467a7369a773f37de98c028a1c5c137d
               alt="Luxurious Salon"
               className="object-cover w-full h-full opacity-80"
             />
